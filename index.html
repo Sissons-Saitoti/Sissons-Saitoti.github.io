@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaBrush Kenya - Plumbing &amp; Painting Services</title>
+  <meta name="description" content="AquaBrush Kenya provides high-quality plumbing and painting services, and reliable tool hire, for homes and businesses across Kenya. Free site visits and 24/7 emergency plumbing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#home" class="nav__logo">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.4 6 10.7a6 6 0 0 1-12 0c0-4.3 6-10.7 6-10.7Z"/></svg>
+        AquaBrush<span> Kenya</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="nav__link active">Home</a>
+        <a href="#about" class="nav__link">Our Mission</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="tel:+254700000000" class="nav__phone">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg>
+          +254 7XX XXX XXX
+        </a>
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">Get a Quote</a>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn nav__hamburger" id="hamburger" aria-label="Open menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__container">
+        <div class="hero__grid">
+
+          <div class="hero__text reveal">
+            <span class="eyebrow">Plumbing &amp; Painting · Kenya</span>
+            <h1 class="hero__title">Plumbing &amp; Painting, <span class="hero__title-accent">Done Right.</span></h1>
+            <p class="hero__tagline">Quality services for plumbing and painting</p>
+
+            <p class="hero__desc">
+              We provide high-quality plumbing and painting services, and supply reliable tools, that help homes and businesses in Kenya look great and work flawlessly. Professionalism, honesty, and lasting results — on every job.
+            </p>
+
+            <div class="hero__cta">
+              <a href="#contact" class="btn btn--primary btn--lg">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                Get a Free Quote
+              </a>
+              <a href="tel:+254700000000" class="btn btn--outline btn--lg">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg>
+                Call Now
+              </a>
+            </div>
+
+            <div class="hero__trust">
+              <div class="trust-list">
+                <span class="trust-pill">24/7 Emergency Plumbing</span>
+                <span class="trust-pill">Free Site Visit &amp; Quotation</span>
+                <span class="trust-pill">PPR · GI · PVC Pipe Fitting</span>
+                <span class="trust-pill">Waterproofing &amp; Epoxy Coating</span>
+                <span class="trust-pill">Tool Hire Available</span>
+              </div>
+            </div>
+
+            <div class="availability-badge">
+              <span class="pulse-dot"></span>
+              Emergency plumbing — available 24/7
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="badge-wrap">
+              <div class="badge-glow" aria-hidden="true"></div>
+              <div class="badge-ring" aria-hidden="true"></div>
+              <div class="badge-frame">
+                <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 3.7s5 5.2 5 8.6a5 5 0 0 1-10 0c0-3.4 5-8.6 5-8.6Z" transform="translate(-2,0)"/>
+                </svg>
+                <svg class="badge-icon badge-icon--roller" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="10" height="6" rx="1.5"/>
+                  <path d="M8 10v4"/>
+                  <rect x="6" y="14" width="4" height="7" rx="1"/>
+                </svg>
+              </div>
+              <div class="float-badge float-badge--tl" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L2.5 18.5l3 3 6.8-6.8a4 4 0 0 0 5.4-5.4l-2.7 2.7-2.3-2.3 2.7-2.7Z"/></svg>
+              </div>
+              <div class="float-badge float-badge--tr" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+              </div>
+              <div class="float-badge float-badge--br" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="scroll-indicator" id="scrollIndicator" aria-label="Scroll down">
+        <span></span>
+      </button>
+    </section>
+
+    <!-- ============ MISSION / ABOUT ============ -->
+    <section id="about" class="section section--alt">
+      <div class="section__container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Our Mission</h2>
+          <p class="section__desc">To provide high-quality plumbing and painting services, and supply reliable tools that help homes and businesses in Kenya look great and work flawlessly.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card card--elevated reveal">
+            <div class="card__icon-header">
+              <span class="card__icon card__icon--blue">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </span>
+              <h3>What Drives Us</h3>
+            </div>
+            <p class="card__body-text">
+              AquaBrush Kenya was built around one idea: quality services for plumbing and painting, delivered with honesty. Every job — from a leaking pipe to a full commercial repaint — gets the same standard of work, whether it takes an hour or a week.
+            </p>
+            <p class="card__body-text">
+              We're committed to professionalism, honesty, and lasting results on every job we take on, for homeowners and businesses alike.
+            </p>
+          </div>
+
+          <div class="card card--soft reveal">
+            <div class="card__icon-header">
+              <span class="card__icon card__icon--orange">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+              </span>
+              <h3>What We Stand For</h3>
+            </div>
+            <ul class="value-list">
+              <li class="value-item">
+                <span class="value-item__icon">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </span>
+                <div>
+                  <h4>Professionalism</h4>
+                  <p>Trained technicians, tidy work sites, and clear communication from quote to completion.</p>
+                </div>
+              </li>
+              <li class="value-item">
+                <span class="value-item__icon">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/></svg>
+                </span>
+                <div>
+                  <h4>Honesty</h4>
+                  <p>Straight answers on cost and timelines, with no hidden charges after the quote.</p>
+                </div>
+              </li>
+              <li class="value-item">
+                <span class="value-item__icon">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <h4>Lasting Results</h4>
+                  <p>Work that holds up — pipes that stay sealed, paint that stays sharp for years, not months.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="why-card__icon why-card__icon--blue">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h4>24/7 Emergency Response</h4>
+            <p>Burst pipe at midnight? Our emergency plumbing line doesn't close.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon why-card__icon--orange">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h4>Free Site Visit &amp; Quotation</h4>
+            <p>We assess the job in person before you commit to anything.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon why-card__icon--teal">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L2.5 18.5l3 3 6.8-6.8a4 4 0 0 0 5.4-5.4l-2.7 2.7-2.3-2.3 2.7-2.7Z"/></svg>
+            </div>
+            <h4>Skilled, Reliable Technicians</h4>
+            <p>Trained crews for both plumbing and painting, on every job.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon why-card__icon--purple">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h4>Tool Hire Available</h4>
+            <p>Need the equipment instead of the crew? We rent that out too.</p>
+          </div>
+        </div>
+
+        <div class="cta-card reveal">
+          <div class="cta-card__icon">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.7s5 5.2 5 8.6a5 5 0 0 1-10 0c0-3.4 5-8.6 5-8.6Z"/></svg>
+          </div>
+          <h3>Ready to Fix, Refresh, or Renovate?</h3>
+          <p>Whether it's a leaking pipe or a full repaint, our team is ready to help — starting with a free site visit and an honest quote.</p>
+          <div class="cta-card__actions">
+            <a href="#contact" class="btn btn--primary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Get a Free Quote
+            </a>
+            <a href="tel:+254700000000" class="btn btn--outline">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg>
+              Call Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section">
+      <div class="section__container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Our Services</h2>
+          <p class="section__desc">From emergency pipe repairs to full commercial repaints, here's everything AquaBrush Kenya handles — plus a few extras.</p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/><path d="M15 3v18"/></svg>
+            All Services
+          </button>
+          <button class="filter-btn" data-filter="plumbing">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.7s5 5.2 5 8.6a5 5 0 0 1-10 0c0-3.4 5-8.6 5-8.6Z" transform="translate(2,0)"/></svg>
+            Plumbing
+          </button>
+          <button class="filter-btn" data-filter="painting">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="10" height="6" rx="1.5"/><path d="M8 10v4"/><rect x="6" y="14" width="4" height="7" rx="1"/></svg>
+            Painting
+          </button>
+          <button class="filter-btn" data-filter="extra">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            Extra Services
+          </button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Plumbing -->
+          <div class="service-card reveal" data-category="plumbing">
+            <span class="service-card__icon service-card__icon--blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M12 22v-6M4.9 4.9l4.2 4.2M14.9 14.9l4.2 4.2M2 12h6M16 12h6M4.9 19.1l4.2-4.2M14.9 9.1l4.2-4.2"/></svg></span>
+            <h4>Leak Detection &amp; Pipe Repairs</h4>
+            <p>Tracing and fixing leaks before they cause water damage.</p>
+            <span class="category-badge category-badge--blue">Plumbing</span>
+          </div>
+
+          <div class="service-card reveal" data-category="plumbing">
+            <span class="service-card__icon service-card__icon--blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="9" rx="1"/><path d="M7 11V8a5 5 0 0 1 10 0v3"/></svg></span>
+            <h4>Bathroom &amp; Kitchen Plumbing</h4>
+            <p>Fittings, drainage, and pipework for wet areas done properly.</p>
+            <span class="category-badge category-badge--blue">Plumbing</span>
+          </div>
+
+          <div class="service-card reveal" data-category="plumbing">
+            <span class="service-card__icon service-card__icon--blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 4v16M4 9h5"/></svg></span>
+            <h4>Water Tank, Pump &amp; Pressure Systems</h4>
+            <p>Installation and setup so water pressure stays consistent.</p>
+            <span class="category-badge category-badge--blue">Plumbing</span>
+          </div>
+
+          <div class="service-card reveal" data-category="plumbing">
+            <span class="service-card__icon service-card__icon--blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 12a9 9 0 0 1 9-9M3 12a9 9 0 0 0 9 9"/><path d="m15 9 3 3-3 3"/></svg></span>
+            <h4>Drain Cleaning &amp; Sewer Unclogging</h4>
+            <p>Clearing blockages fast, without damaging existing pipework.</p>
+            <span class="category-badge category-badge--blue">Plumbing</span>
+          </div>
+
+          <div class="service-card reveal" data-category="plumbing">
+            <span class="service-card__icon service-card__icon--blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span>
+            <h4>Geyser, Shower &amp; Water Heater Installation</h4>
+            <p>Safe fitting and connection of hot water systems.</p>
+            <span class="category-badge category-badge--blue">Plumbing</span>
+          </div>
+
+          <div class="service-card reveal" data-category="plumbing">
+            <span class="service-card__icon service-card__icon--blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L2.5 18.5l3 3 6.8-6.8a4 4 0 0 0 5.4-5.4l-2.7 2.7-2.3-2.3 2.7-2.7Z"/></svg></span>
+            <h4>Pipe Fitting: PPR, GI, PVC</h4>
+            <p>Correct fittings and materials matched to the job.</p>
+            <span class="category-badge category-badge--blue">Plumbing</span>
+          </div>
+
+          <div class="service-card reveal" data-category="plumbing">
+            <span class="service-card__icon service-card__icon--blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+            <h4>Emergency Plumbing — 24/7</h4>
+            <p>Urgent leaks and failures handled any time, day or night.</p>
+            <span class="category-badge category-badge--blue">Plumbing</span>
+          </div>
+
+          <!-- Painting -->
+          <div class="service-card reveal" data-category="painting">
+            <span class="service-card__icon service-card__icon--orange"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21v-4a4 4 0 0 1 4-4h10l4-4-4-4-4 4v10a4 4 0 0 1-4 4H3Z"/></svg></span>
+            <h4>Interior &amp; Exterior House Painting</h4>
+            <p>Full home repaints, inside and out, done cleanly.</p>
+            <span class="category-badge category-badge--orange">Painting</span>
+          </div>
+
+          <div class="service-card reveal" data-category="painting">
+            <span class="service-card__icon service-card__icon--orange"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span>
+            <h4>Office, Shop &amp; Commercial Painting</h4>
+            <p>Minimal disruption painting for working business premises.</p>
+            <span class="category-badge category-badge--orange">Painting</span>
+          </div>
+
+          <div class="service-card reveal" data-category="painting">
+            <span class="service-card__icon service-card__icon--orange"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span>
+            <h4>Wall Surface Preparation &amp; Skimming</h4>
+            <p>Smoothing and prepping walls so paint finishes properly.</p>
+            <span class="category-badge category-badge--orange">Painting</span>
+          </div>
+
+          <div class="service-card reveal" data-category="painting">
+            <span class="service-card__icon service-card__icon--orange"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18M5 9V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M4 9h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9Z"/></svg></span>
+            <h4>Ceiling, Grille &amp; Door Painting</h4>
+            <p>The detail work that finishes a room off properly.</p>
+            <span class="category-badge category-badge--orange">Painting</span>
+          </div>
+
+          <div class="service-card reveal" data-category="painting">
+            <span class="service-card__icon service-card__icon--orange"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/><path d="M2 18c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/></svg></span>
+            <h4>Waterproofing &amp; Epoxy Floor Coating</h4>
+            <p>Sealing surfaces against moisture and wear, indoors or out.</p>
+            <span class="category-badge category-badge--orange">Painting</span>
+          </div>
+
+          <div class="service-card reveal" data-category="painting">
+            <span class="service-card__icon service-card__icon--orange"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M17 12.5 21 17l-4 4-4.5-4"/><path d="m3 21 7.5-7.5"/></svg></span>
+            <h4>Colour Consultation &amp; Spray Painting</h4>
+            <p>Help choosing colours, plus fast, even spray-finish application.</p>
+            <span class="category-badge category-badge--orange">Painting</span>
+          </div>
+
+          <div class="service-card reveal" data-category="painting">
+            <span class="service-card__icon service-card__icon--orange"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M8 5l4 3 4-3"/><path d="M6 10h12l-1.5 11a2 2 0 0 1-2 1.8h-5a2 2 0 0 1-2-1.8L6 10Z"/></svg></span>
+            <h4>Pressure Washing Before Painting</h4>
+            <p>Cleaning surfaces so paint adheres and lasts longer.</p>
+            <span class="category-badge category-badge--orange">Painting</span>
+          </div>
+
+          <!-- Extra -->
+          <div class="service-card reveal" data-category="extra">
+            <span class="service-card__icon service-card__icon--teal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+            <h4>Free Site Visit &amp; Quotation</h4>
+            <p>We assess the job in person before you commit to anything.</p>
+            <span class="category-badge category-badge--teal">Extra</span>
+          </div>
+
+          <div class="service-card reveal" data-category="extra">
+            <span class="service-card__icon service-card__icon--teal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></span>
+            <h4>Project Management for Construction Finishing</h4>
+            <p>Coordinating plumbing and painting trades on larger builds.</p>
+            <span class="category-badge category-badge--teal">Extra</span>
+          </div>
+
+          <div class="service-card reveal" data-category="extra">
+            <span class="service-card__icon service-card__icon--teal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L2.5 18.5l3 3 6.8-6.8a4 4 0 0 0 5.4-5.4l-2.7 2.7-2.3-2.3 2.7-2.7Z"/></svg></span>
+            <h4>Maintenance Contracts</h4>
+            <p>Ongoing plumbing and painting upkeep for homes, schools &amp; offices.</p>
+            <span class="category-badge category-badge--teal">Extra</span>
+          </div>
+
+          <div class="service-card reveal" data-category="extra">
+            <span class="service-card__icon service-card__icon--teal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+            <h4>Tool Hire / Rental</h4>
+            <p>Rent the right equipment for a job you'd rather handle yourself.</p>
+            <span class="category-badge category-badge--teal">Extra</span>
+          </div>
+        </div>
+
+        <p class="no-results" id="noResults" hidden>No services in this category yet.</p>
+
+        <div class="cta-card cta-card--compact reveal">
+          <h3>Not Sure What You Need?</h3>
+          <p>Book a free site visit and we'll assess the job and give you an honest, no-obligation quote.</p>
+          <a href="#contact" class="btn btn--primary btn--lg">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            Book a Free Site Visit
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section--alt">
+      <div class="section__container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Get In Touch</h2>
+          <p class="section__desc">Request a free quote or ask us anything — plumbing emergency or painting project, we're ready to help.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-card">
+              <span class="info-card__icon info-card__icon--blue">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg>
+              </span>
+              <div>
+                <h4>Phone</h4>
+                <p class="info-card__value">+254 7XX XXX XXX</p>
+                <p class="info-card__note">Call or WhatsApp — placeholder, add your real number</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-card__icon info-card__icon--orange">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <div>
+                <h4>Email</h4>
+                <p class="info-card__value">info@aquabrushkenya.co.ke</p>
+                <p class="info-card__note">Placeholder — add your real business email</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-card__icon info-card__icon--teal">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <h4>Service Area</h4>
+                <p class="info-card__value">Kenya</p>
+                <p class="info-card__note">Placeholder — add your city / coverage area</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-card__icon info-card__icon--purple">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <div>
+                <h4>Emergency Plumbing</h4>
+                <p class="info-card__value">Available 24/7</p>
+                <p class="info-card__note">Call anytime for urgent leaks &amp; failures</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <div class="card card--elevated">
+              <div class="card__icon-header">
+                <span class="card__icon card__icon--blue">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 21.7a.5.5 0 0 0 .94-.02l6.5-19a.5.5 0 0 0-.63-.63l-19 6.5a.5.5 0 0 0-.02.94l7.93 3.18a2 2 0 0 1 1.11 1.11z"/><path d="m21.85 2.15-10.94 10.94"/></svg>
+                </span>
+                <div>
+                  <h3>Request a Free Quote</h3>
+                  <p class="muted">We'll get back to you within 24 hours</p>
+                </div>
+              </div>
+
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Jane Wanjiru" required />
+                    <span class="form-error" id="nameError"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" required />
+                    <span class="form-error" id="phoneError"></span>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" />
+                    <span class="form-error" id="emailError"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="serviceType">Service Needed *</label>
+                    <select id="serviceType" name="serviceType" required>
+                      <option value="" disabled selected>Select a service</option>
+                      <option value="plumbing">Plumbing</option>
+                      <option value="painting">Painting</option>
+                      <option value="both">Both Plumbing &amp; Painting</option>
+                      <option value="tool-hire">Tool Hire</option>
+                      <option value="other">Something Else</option>
+                    </select>
+                    <span class="form-error" id="serviceTypeError"></span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="message">Tell Us About the Job *</label>
+                  <textarea id="message" name="message" rows="5" placeholder="Location, what needs doing, and when you'd like it done..." required></textarea>
+                  <span class="form-error" id="messageError"></span>
+                </div>
+
+                <div id="formSuccess" class="form-success" hidden>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  Thanks! We've received your request — expect a call within 24 hours.
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn--primary btn--lg btn--flex">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 21.7a.5.5 0 0 0 .94-.02l6.5-19a.5.5 0 0 0-.63-.63l-19 6.5a.5.5 0 0 0-.02.94l7.93 3.18a2 2 0 0 1 1.11 1.11z"/><path d="m21.85 2.15-10.94 10.94"/></svg>
+                    Request Quote
+                  </button>
+                  <button type="reset" class="btn btn--outline btn--lg" id="resetFormBtn">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+                    Reset Form
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-card cta-card--compact reveal">
+          <h3>Prefer to Call?</h3>
+          <p>For urgent plumbing issues or quick questions, calling is fastest.</p>
+          <div class="cta-card__actions">
+            <a href="tel:+254700000000" class="btn btn--muted">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg>
+              Call Now
+            </a>
+            <a href="mailto:info@aquabrushkenya.co.ke" class="btn btn--outline">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Email Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <h3>AquaBrush Kenya</h3>
+          <p class="footer__role">Plumbing &amp; Painting Services</p>
+          <p class="footer__blurb">Quality services for plumbing and painting — professionalism, honesty, and lasting results on every job.</p>
+        </div>
+
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Mission</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h4>Get In Touch</h4>
+          <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg><a href="tel:+254700000000">+254 7XX XXX XXX</a></p>
+          <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:info@aquabrushkenya.co.ke">info@aquabrushkenya.co.ke</a></p>
+          <p><span class="pulse-dot pulse-dot--sm"></span>Emergency plumbing — 24/7</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> AquaBrush Kenya. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
